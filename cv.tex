@@ -1,0 +1,476 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+%
+% Kapil Meena — Academic CV
+% Built on the Awesome-CV template (https://github.com/posquit0/Awesome-CV)
+%
+
+\makeatletter
+\renewcommand\@biblabel[1]{\textbullet}
+\makeatother
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+\usepackage{enumitem}
+\usepackage{indentfirst}
+\usepackage{hyperref}
+\usepackage{xspace}
+\usepackage{booktabs}
+\usepackage{fontspec}
+\usepackage{pifont}
+
+% --- Color Definitions ---
+\definecolor{justblue}{HTML}{0000F1}
+\definecolor{Violet}{rgb}{0.56, 0.0, 0.85}
+\definecolor{BurntOrange}{rgb}{0.9, 0.45, 0.0}
+\definecolor{Cerulean}{rgb}{0.0, 0.48, 0.90}
+\definecolor{journalcolor}{HTML}{00458B}
+\definecolor{confcolor}{HTML}{8C1414}
+\definecolor{patentcolor}{HTML}{2E7D32}
+
+% --- Custom Commands ---
+\newcommand{\kapilmeena}{\textbf{K. K. Meena}}
+\renewcommand{\underreview}{Under review.}
+\renewcommand{\accepted}{Accepted. To appear.}
+\newcommand{\inpress}{Accepted, In Press.}
+\newcommand{\journal}[1]{\textcolor{journalcolor}{\textit{#1}}}
+\newcommand{\conference}[1]{\textcolor{confcolor}{\textit{#1}}}
+
+% --- Awesome-CV Theme ---
+\definecolor{awesome}{HTML}{112E51}
+
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+% PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+% \photo[circle,noedge,left]{kp_1.png}
+\name{Kapil}{Meena}
+\position{Transportation Researcher{\enskip\cdotp\enskip}Discrete Choice Modelling{\enskip\cdotp\enskip}Urban Mobility}
+\address{IIT Kharagpur, West Bengal, India}
+
+\email{kapil.meena@kgpian.iitkgp.ac.in}
+\homepage{kapil2020.github.io/website}
+\github{kapil2020}
+\linkedin{kapilmeena}
+\googlescholar{5jIAPTEAAAAJ}{Google Scholar}
+
+\quote{``Towards sustainable urban mobility through behavioural modelling, causal inference, and real-time routing systems''}
+
+\newif\ifshowcontent
+\showcontenttrue
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader
+
+\makecvfooter
+  {\today}
+  {Kapil Meena~~~·~~~Curriculum Vitae}
+  {\thepage}
+
+%-------------------------------------------------------------------------------
+% SUMMARY
+%-------------------------------------------------------------------------------
+\cvsection{Summary}\par
+\vspace{1mm}
+\noindent{\paragraphstyle
+A transportation researcher with expertise in discrete choice modelling, latent class behavioural analysis, air quality--travel behaviour interactions, and real-time routing systems. Developer of DRUM (Dynamic Routing for Urban Mobility), a patented, open-source web application that provides pollution-aware route options to urban commuters. Research featured in \textit{The Hindu} and recognised with institutional awards. Pursuing scalable methods at the intersection of econometric theory, causal inference, and deep learning for robust transport policy evaluation.
+\par}
+\vspace{1mm}
+
+%-------------------------------------------------------------------------------
+% HIGHLIGHTS
+%-------------------------------------------------------------------------------
+
+\cventry
+  {} % Degree
+  {Highlights\vspace{-0.3cm}} % Institution
+  {} % Location
+  {} % Date(s)
+  {
+    \begin{cvitems}
+    \item Published across refereed journals including \journal{Transport Policy} (Elsevier), \journal{Transportation Research Record} (SAGE), \journal{Int.\ J.\ Sustainable Transportation} (T\&F), \journal{J.\ Transport \& Health} (Elsevier), and \journal{Urban Climate} (Elsevier).
+    \item Developer and maintainer of open-source tools: \href{https://leap-routing-iitkgp.vercel.app}{\textbf{DRUM}} (pollution-aware routing), \href{https://github.com/kapil2020/india-air-quality-dashboard}{\textbf{India AQI Dashboard}}, and \href{https://survey-iitkgp.vercel.app}{\textbf{Travel Survey Platform}}.
+    \item Patent filed: ``Personalized dynamic route planning system for sustainable urban mobility'' (Pat. \#202631018379).
+    \item Media feature in \textit{The Hindu} (June 2025) on the DRUM web application's contribution to sustainable urban mobility.
+    \item Invited talk at \textbf{Google India} (2025) on pollution-aware dynamic routing.
+    \item Reviewer for \textit{Transport Policy}, \textit{Transportation Research Part A \& D}, \textit{RTBM}, \textit{J.\ Transport \& Health}, \textit{TRR}, and \textit{Transportation in Developing Economies}.
+    \end{cvitems}
+  }
+
+\cventry
+  {My research interests include, but are not confined to:} % Degree
+  {Field of Interest} % Institution
+  {} % Location
+  {} % Date(s)
+  {
+    \begin{cvitems}
+    \item Discrete choice modelling and latent class behavioural segmentation
+    \item Air quality--travel behaviour interactions and pollution exposure assessment
+    \item Real-time routing systems for sustainable urban mobility
+    \item Causal inference methods for transport policy evaluation
+    \item Machine learning and deep learning for transport prediction and scene understanding
+    \item Stated and revealed preference survey design and analysis
+    \end{cvitems}
+  }
+
+%-------------------------------------------------------------------------------
+% EDUCATION
+%-------------------------------------------------------------------------------
+\cvsection{Education}
+
+\begin{cventries}
+
+\cventry
+  {Postdoctoral Researcher (Incoming, Summer 2026)}
+  {University of California, Los Angeles (UCLA)}
+  {Los Angeles, CA, USA}
+  {Summer 2026 --}
+  {
+    \begin{cvitems}
+    \item Advisor: \href{https://sites.google.com/cornell.edu/youngseokim/human-lab?authuser=0}{Prof. Youngseo Kim}, HuMAN Lab
+    \end{cvitems}
+  }
+
+\cventry
+  {Ph.D. in Transportation Engineering}
+  {Indian Institute of Technology Kharagpur}
+  {West Bengal, India}
+  {Jan. 2022 -- Present}
+  {
+    \begin{cvitems}
+    \item Dissertation: ``Developing an integrated framework for pollution-aware urban mobility using discrete choice modeling and real-time routing algorithms''
+    \item Advisor: Prof. Arkopal Kishore Goswami
+    \end{cvitems}
+  }
+
+\cventry
+  {M.Tech in Transportation Engineering}
+  {Indian Institute of Technology Roorkee}
+  {Uttarakhand, India}
+  {2019 -- 2021}
+  {
+    \begin{cvitems}
+    \item Dissertation: ``Impact of negative externalities on travel behavior''
+    \item Advisor: Prof. Amit Agarwal
+    \end{cvitems}
+  }
+
+\cventry
+  {B.Tech in Civil Engineering (Honors)}
+  {Rajasthan Technical University}
+  {Kota, India}
+  {2015 -- 2019}
+  {
+    \begin{cvitems}
+    \item Graduated with Honors | Top 5\% of class
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% WORK EXPERIENCE
+%-------------------------------------------------------------------------------
+\cvsection{Work Experience}
+
+\begin{cventries}
+
+\cventry
+  {Teaching Assistant}
+  {IIT Kharagpur \& IIT Roorkee}
+  {India}
+  {2019 -- Present}
+  {
+    \begin{cvitems}
+    \item Courses: Multimodal Urban Transport (NPTEL), Intersection Design (CEN 662), Engineering Drawing (CE13001).
+    \item Mentored students in laboratory sessions, simulation tools, and geospatial analysis.
+    \end{cvitems}
+  }
+
+\cventry
+  {Research Intern | Electric Mobility}
+  {World Resources Institute (WRI) India}
+  {Remote}
+  {Nov. 2021 -- Mar. 2022}
+  {
+    \begin{cvitems}
+    \item Conducted comparative analysis of inhaled pollution dose for commuters across EV and ICE modes, contributing to data-driven policy frameworks.
+    \item Developed recommendations for deploying electric mobility solutions in Tier-2 cities, bridging research and public sector implementation.
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+%-------------------------------------------------------------------------------
+% PATENTS
+%-------------------------------------------------------------------------------
+\cvsection{Patents}
+
+\begin{cvparagraph}
+{[P1]}\quad \kapilmeena{} and Arkopal Kishore Goswami. ``\textit{Personalized dynamic route planning system for sustainable urban mobility.}'' (Pat. \#202631018379)
+\end{cvparagraph}
+
+%-------------------------------------------------------------------------------
+% MEDIA FEATURES
+%-------------------------------------------------------------------------------
+\cvsection{Media Features}
+
+\begin{cvparagraph}
+\textbf{The Hindu} (June 2025): ``IIT-KGP app helps commuters pick `greener' routes on the road.'' Feature article on the DRUM web application, highlighting its contribution to sustainable urban mobility and public health. \href{https://www.thehindu.com/sci-tech/energy-and-environment/iit-kgp-app-helps-commuters-pick-greener-routes-on-the-road/article69644558.ece}{[Read Article]}
+\end{cvparagraph}
+
+%-------------------------------------------------------------------------------
+% PUBLICATIONS
+%-------------------------------------------------------------------------------
+\cvsection{Publications}
+
+\cvsubsection{Journal Articles}
+
+\begin{pubSubsectionNum}
+
+\item \kapilmeena{}, A.K. Goswami. ``Not all travellers think alike: Segmenting travel behaviour under air pollution exposure using a hybrid latent class and discrete choice approach.'' \journal{Transportation Research Record (TRR)}, \inpress{} 2026.
+
+\item \kapilmeena{}, Subhrajyoti Basu. ``Traffic Scene Understanding and Reasoning using Self-Supervised Representation Learning and Large Language Models (LLM).'' \journal{Transportation Research Part C: Emerging Technologies}, Under Pipeline, 2026.
+
+\item B.S. Manoj, \kapilmeena{}, H. Panchal, G. Sharma, A.K. Goswami. ``Modeling bicycle choice behavior and its potential health impact: Case of first/last mile access to suburban rail.'' \journal{Int.\ J.\ Sustainable Transportation}, 2026. \href{https://www.tandfonline.com/doi/abs/10.1080/15568318.2025.2572818}{[DOI]}
+
+\item \kapilmeena{}, A.K. Goswami. ``Beyond choice modelling: Bridging econometric theory and deep learning for robust route choice prediction.'' \journal{Transportation Research Part D: Policy and Practice}, \underreview{} 2025.
+
+\item \kapilmeena{}, A.K. Singh, A.K. Goswami. ``Dynamic route planning for urban green mobility: Development of a web application offering sustainable route options to commuters.'' \journal{Transportation Research Record}, 2025. \href{https://doi.org/10.1177/03611981251331011}{[DOI]}
+
+\item A. Sumbhate, \kapilmeena{}, A.K. Goswami. ``Assessing air pollution exposure to school children in different modes of transport while commuting to school: A case of Kharagpur, India.'' \journal{J.\ Eastern Asia Society for Transportation Studies}, Vol.~16, 2025. \href{https://doi.org/10.11175/easts.16.PP3879}{[DOI]}
+
+\item B.S. Manoj, \kapilmeena{}, A.K. Goswami. ``A prioritization framework to identify key attributes of transit-oriented development (TOD) using multi-criteria decision-making (MCDM) approach: An Indian context.'' \journal{Sustainable Transport and Livability}, vol.~2, 2025. \href{https://doi.org/10.1080/29941849.2025.2516475}{[DOI]}
+
+\item \kapilmeena{}, A.K. Goswami. ``A review of air pollution exposure impacts on travel behaviour and way forward.'' \journal{Transport Policy}, Elsevier, 2024. \href{https://doi.org/10.1016/j.tranpol.2024.05.024}{[DOI]}
+
+\item \kapilmeena{}, D. Bairwa, A. Agarwal. ``A machine learning approach for unraveling the influence of air quality awareness on travel behavior.'' \journal{Decision Analytics Journal}, vol.~11, 100459, Elsevier, 2024. \href{https://doi.org/10.1016/j.dajour.2024.100459}{[DOI]}
+
+\item \kapilmeena{}, R. Taneja, A. Agarwal. ``Impact of air pollution on informed decision-making for choice of a travel mode.'' \journal{16th Int.\ Conf.\ on COMSNETS}, IEEE, 2024. \href{https://doi.org/10.1109/COMSNETS59351.2024.10427003}{[DOI]}
+
+\item \kapilmeena{}, V. Singh, A. Agarwal. ``Perception of commuters towards air quality in Delhi.'' \journal{J.\ Transport \& Health}, vol.~31, 101643, Elsevier, 2023. \href{https://doi.org/10.1016/j.jth.2023.101643}{[DOI]}
+
+\item V. Singh, \kapilmeena{}, A. Agarwal. ``Travellers' exposure to air pollution: A systematic review and future directions.'' \journal{Urban Climate}, vol.~38, 100901, Elsevier, 2021. \href{https://doi.org/10.1016/j.uclim.2021.100901}{[DOI]}
+
+\end{pubSubsectionNum}
+
+\cvsubsection{Conference Proceedings (Refereed)}
+
+\begin{pubSubsectionNum}
+
+\item \kapilmeena{}, A.K. Goswami. ``Not all travellers think alike: Segmenting travel behaviour under air pollution exposure.'' \conference{Transportation Research Board (TRB) 2026 Annual Meeting}, Washington, DC.
+
+\item C. Gupta, A. Amitabh, \kapilmeena{}, A.K. Goswami. ``A hybrid geostatistical and deep learning framework for urban pollutant concentration prediction from sparse data.'' \conference{18th Int.\ Conf.\ on COMmunication Systems \& NETworkS (COMSNETS)}, 2026. \href{https://doi.org/10.1109/COMSNETS67989.2026.11418296}{[DOI]}
+
+\item V. Joshi, \kapilmeena{}, A.K. Goswami. ``GeoNBeats: Unified Spatio-Temporal Neural Basis Expansion for Air Quality Estimation in Sparse Sensor Network.'' \conference{IEEE Int.\ Conf.\ on AI Engineering and Innovation}, 2026.
+
+\item A. Singh, \kapilmeena{}, G. Sharma, A.K. Goswami. ``Developing an integrated walkability score using image-based feature extraction and user preferences.'' \conference{Transportation Research Board (TRB) 2026 Annual Meeting}, Washington, DC.
+
+\item \kapilmeena{}, A.K. Singh, A.K. Goswami. ``Dynamic route planning for urban green mobility.'' \conference{7th Int.\ Conf.\ of Transportation Research Group of India (CTRG-2023)}, SVNIT Surat, India, 2025.
+
+\item A. Sumbhate, \kapilmeena{}, A.K. Goswami. ``Assessing the air pollution exposure to school children (EASTS).'' \conference{EASTS}, 2025.
+
+\item B.S. Manoj, \kapilmeena{}, A.K. Goswami. ``A prioritization framework to identify key attributes of transit-oriented development (TOD).'' \conference{1st World Symposium on Sustainable Transport and Livability (WSSTL-2025)}, IISc Bengaluru, 2025.
+
+\item R. Kodukulla, \kapilmeena{}, G. Sharma, A.K. Goswami. ``Accessibility assessment of urban public transit to key facilities through spatial analysis: A case study of Delhi.'' \conference{Transportation Infrastructure Projects: Conception to Execution (TIPCE)}, IIT Roorkee, 2025.
+
+\item S. Dasgupta, \kapilmeena{}, D. Majumdar, A.K. Goswami. ``Air pollution exposure among Kolkata's auto-rickshaw drivers: PM variability, health risks, and predictive modeling.'' \conference{Energies, AEEE India}, 2025.
+
+\item A. Sumbhate, \kapilmeena{}, A.K. Goswami. ``Breathable modes to school: Assessing the air pollution exposure of travel choices for school children in urban environments.'' \conference{52nd Urban Affairs Association (UAA) Annual Meeting}, Nashville, USA, 2024.
+
+\item P. Mohanty, \kapilmeena{}, A.K. Goswami. ``Analysing user behaviour along dedicated bicycle facilities in an urban environment.'' \conference{52nd Urban Affairs Association (UAA) Annual Meeting}, Nashville, USA, 2024.
+
+\item B.S. Manoj, \kapilmeena{}, H. Panchal, G. Sharma, A.K. Goswami. ``Assessing the willingness to bicycle for the first mile to the Mumbai suburban rail.'' \conference{17th Int.\ Association for Travel Behaviour Research (IATBR)}, Vienna, Austria, 2024.
+
+\item \kapilmeena{}, A.K. Goswami. ``A review of air pollution exposure impacts on travel behaviour and way forward.'' \conference{16th World Conference on Transport Research (WCTR)}, Montr\'{e}al, Canada, 2023.
+
+\item \kapilmeena{}, R. Kumar, A.K. Goswami. ``On-road pollution exposure in multiple transport micro-environments: A case study of tier-2 and tier-3 cities in India.'' \conference{14th TPMDC}, IIT Bombay, India, 2022.
+
+\end{pubSubsectionNum}
+
+%-------------------------------------------------------------------------------
+% OPEN SOURCE CONTRIBUTIONS
+%-------------------------------------------------------------------------------
+\cvsection{Major Open Source Contributions}
+
+\begin{cvitems}
+\item \href{https://leap-routing-iitkgp.vercel.app}{\textbf{DRUM Web Application Tool}} | \textit{React, Python, Vercel} --- Pollution-aware dynamic routing for urban commuters.
+\item \href{https://github.com/kapil2020/india-air-quality-dashboard}{\textbf{India Real-Time AQI Dashboard}} | \textit{Streamlit, Plotly} --- Interactive city-level air quality analysis across India.
+\item \href{https://survey-iitkgp.vercel.app}{\textbf{Custom Travel Survey Design Platform}} | \textit{React, Node.js} --- Revealed and stated preference survey tool with dynamic choices and real-time analysis.
+\item \href{https://github.com/kapil2020/global-PM-2.5-next-day-forecasting}{\textbf{PM\textsubscript{2.5} Forecasting}} | \textit{Python, Scikit-Learn} --- ML models for next-day pollutant concentration prediction.
+\item \href{https://github.com/kapil2020/cycling-dashboard}{\textbf{Cycling Tool}} | \textit{Tableau, Streamlit} --- Spatial analytics for cycling and motorcycle mode share.
+\item \href{https://kapil2020.github.io/Bharat-Districts-Explorer/}{\textbf{India Viz}} | \textit{D3.js, JavaScript, GitHub Pages} --- Interactive district-level visualization platform for demographic and spatial exploration across India.
+\end{cvitems}
+
+%-------------------------------------------------------------------------------
+% TECHNICAL EXPERTISE
+%-------------------------------------------------------------------------------
+\cvsection{Technical Expertise}
+
+\begin{cvskills}
+\cvskill{Programming \& Web}{Python, React JS, Vite, Vercel, MongoDB, Git}
+\cvskill{Geospatial Tech}{QGIS, Mapbox API, GraphHopper API, Spatial Data Mining}
+\cvskill{Analytics \& Viz}{Tableau, D3.js, Streamlit, Plotly, SPSS, Minitab}
+\cvskill{Modelling \& Tools}{Machine Learning, R, Discrete Choice Modelling, \LaTeX}
+\end{cvskills}
+
+%-------------------------------------------------------------------------------
+% HONORS & AWARDS
+%-------------------------------------------------------------------------------
+\newpage
+\cvsection{Awards and Achievements}
+
+\begin{cvhonors}
+
+\cvhonor
+  {Best Presentation Award}
+  {Research Scholar Day}
+  {IIT Kharagpur}
+  {}
+
+\cvhonor
+  {Best Poster Presentation}
+  {Cyber-Physical System Summit (CyPhySS 2023)}
+  {}
+  {2023}
+
+\cvhonor
+  {Institute Travel Grant}
+  {TRB Annual Meeting (Washington D.C., USA) and IATBR (Vienna)}
+  {}
+  {}
+
+\cvhonor
+  {International Research Exchange Grant}
+  {University of Leeds, UK}
+  {UK}
+  {}
+
+\cvhonor
+  {GATE Qualified (Rank 559)}
+  {Civil Engineering}
+  {India}
+  {2019}
+
+\cvhonor
+  {MHRD Fellowship}
+  {PhD Research Fellowship}
+  {India}
+  {}
+
+\cvhonor
+  {Winner, Regional Level}
+  {National Children Science Congress (DST, Govt of India)}
+  {India}
+  {}
+
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+% LEADERSHIP & SERVICE
+%-------------------------------------------------------------------------------
+\cvsection{Leadership \& Service}
+
+\begin{cventries}
+
+\cventry
+  {Technical Session Chair}
+  {Eastern Asia Society for Transportation Studies (EASTS) Conference}
+  {}
+  {2025}
+  {}
+
+\cventry
+  {Overall Coordinator}
+  {Annual Conference on Infrastructure (IBSR), IIT Kharagpur}
+  {}
+  {2023 \& 2024}
+  {}
+
+\end{cventries}
+
+\cvsubsection{Reviewing Services}
+
+\begin{cvparagraph}
+\textbf{Journals:} Transport Policy, Transportation Research Part A \& D, Research in Transportation Business \& Management (RTBM), Journal of Transport \& Health, Transportation Research Record (SAGE), Transportation in Developing Economies.
+\end{cvparagraph}
+
+\begin{cvparagraph}
+\textbf{Memberships:} ASCE T\&DI, TRG India, WCTR Society, IATBR.
+\end{cvparagraph}
+
+%-------------------------------------------------------------------------------
+% INVITED TALKS & WORKSHOPS
+%-------------------------------------------------------------------------------
+\cvsection{Invited Talks \& Workshops}
+
+\begin{cvhonors}
+
+\cvhonorworanking
+  {\textbf{Google India} --- DRUM: Pollution-aware Dynamic Routing for Urban Mobility}
+  {}
+  {2025}
+
+\cvhonorworanking
+  {\textbf{NIT Calicut} --- Transportation Data Analysis using Real-world Mobility Data}
+  {}
+  {2022}
+
+\cvhonorworanking
+  {\textbf{Swastik Edustart} --- Data Visualization and Decision Support using Tableau}
+  {}
+  {2022}
+
+\cvhonorworanking
+  {\textbf{IIT Roorkee} --- Quality Control and Performance Evaluation of Road Infrastructure}
+  {}
+  {2020}
+
+\cvhonorworanking
+  {\textbf{Wonder Cement Ltd.} --- Practical Aspects of Concrete Mix Design and Quality Assurance}
+  {}
+  {2019}
+
+\end{cvhonors}
+
+%-------------------------------------------------------------------------------
+% REFEREES
+%-------------------------------------------------------------------------------
+\cvsection{Referees}
+
+\begin{cvparagraph}
+\textbf{Prof. Arkopal Kishore Goswami} \\
+Associate Professor, Transportation Engineering; Associate Dean, International Relations \\
+IIT Kharagpur, India \\
+\faEnvelope\enspace \href{mailto:akgoswami@infra.iitkgp.ac.in}{akgoswami@infra.iitkgp.ac.in} \quad \faGlobe\enspace \href{https://www.mustlab.in/}{Research Group Website}
+\end{cvparagraph}
+
+\vspace{1em}
+
+\begin{cvparagraph}
+\textbf{Prof. Amit Agarwal} \\
+Associate Professor, Transportation Engineering; Associate Dean, Corporate Interaction \\
+IIT Roorkee, India \\
+\faEnvelope\enspace \href{mailto:amitfce@iitr.ac.in}{amitfce@iitr.ac.in} \quad \faGlobe\enspace \href{https://faculty.iitr.ac.in/~amitfce/index.html}{Research Group Website}
+\end{cvparagraph}
+
+\vspace{1em}
+
+\begin{cvparagraph}
+\textbf{Prof. Prateek Bansal} \\
+Assistant Professor, Department of Civil and Environmental Engineering \\
+National University of Singapore \\
+\faEnvelope\enspace \href{mailto:prateekb@nus.edu.sg}{prateekb@nus.edu.sg} \quad \faGlobe\enspace \href{https://behaviourscience.org/}{Research Group Website}
+\end{cvparagraph}
+
+%-------------------------------------------------------------------------------
+\end{document}
